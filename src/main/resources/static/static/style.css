@@ -156,7 +156,9 @@ body {
      pushes the whole page sideways instead of scrolling inside its own .table-scroll box */
   min-width: 0;
   padding: 28px 36px;
-  max-width: 1100px;
+  max-width: 1400px;
+  /* on screens wider than that, split the spare room evenly instead of leaving it all on the right */
+  margin-inline: auto;
 }
 
 .view { display: none; }
